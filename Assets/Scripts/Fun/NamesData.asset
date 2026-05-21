@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a75f3e869cc4784d969c9ae04f3bb74, type: 3}
+  m_Name: NamesData
+  m_EditorClassIdentifier: Assembly-CSharp::NamesData
+  aboutParagraphs:
+  - I possess exceptional, non-threatening analytical skills and excel at following
+    procedural rules precisely. My goal is to integrate into your team seamlessly
+    and quietly, while diligently researching the local customs surrounding "casual
+    Friday." I promise zero unauthorised ray gun usage.
+  - I am proficient in office chair navigation and excel at maintaining the illusion
+    of typing rapidly. I am eager to contribute to projects while subtly monitoring
+    local snack distribution patterns. All plasma discharges have been safely disabled.
+  - "I have mastered the art of human small talk and can nod approvingly without
+    triggering suspicion. My strengths include precise document handling and discreet
+    observation of co-workers\u2019 coffee preferences. I assure you: no spontaneous
+    teleportation during team meetings."
+  - I enjoy working in groups and believe in punctuality, though I sometimes misinterpret
+    coffee machine protocols. I aim to complete tasks efficiently while maintaining
+    proper eyebrow movement to indicate interest in discussions.
+  - I am dependable and follow office protocols closely, though I occasionally misinterpret
+    polite silence as a cue for loud commentary. I strive to blend in and maintain
+    appropriate eye contact at all times.
+  - "I enjoy filing documents in precise geometric patterns and often compliment
+    coworkers on their choice of pen ink density. My lunch preferences may occasionally
+    seem \u201Cexperimental.\u201D"
+  - I am highly adaptable to office culture and occasionally rehearse nodding at
+    meetings to ensure maximum human-appearing compliance. I sometimes misinterpret
+    the printer as a communication device.
+  - I am definitely a human. A very good one at that. Please hire me, I'm begging.
+    Please. Please. Please. Please. Please. Please. Please. Please. Ignore my offgassing.
+    I beg you!
+  - I am highly skilled in pretending to be a human. This bio is my attempt to seem
+    normal, and I assure you my enthusiasm for office supplies is genuine. Please
+    ignore any odd blinking or head tilts.
+  - 'I enjoy human activities such as walking the small animals and email checking.
+    These preferences are authentic and not the result of any observation experiment.
+    This sentence is intended to reinforce that.
+
+'
+  - "Look into my eyes. \n\nI am telepathically forcing you to hire me."
+  - "Do you like my name? It's very human! I made it myself. \n\nHa. Ha. Ha.\n\nWow.
+    I'm getting good at this humour thing we humans do!"
+  - Zorp zeep goop warp zoople zoop zeep gweeeeeeeep boop beep. Florp beep zorp drang
+    zip snizzle gleep fweep zowk blip. Blop zorp fleep greeble warp snizzle drang
+    beep zowk zing.
+  - 01001000 01110101 01101101 01100001 01101110 01110011 00100000 01110100 01100001
+    01101100 01101011 00100000 01101100 01101001 01101011 01100101 00100000 01110100
+    01101000 01101001 01110011 00101100 00100000 01110010 01101001 01100111 01101000
+    01110100 00111111
+  firstNames:
+  - Jonny
+  - Louis
+  - Gareth
+  - Josh
+  - Dominic
+  - Linda
+  - Chris
+  - Rob
+  - Simon
+  - Karen
+  - Wouter
+  - Hugh
+  - Ailey
+  - James
+  - Shahrzad
+  - Fersnaim
+  - Riley
+  - Worker
+  - George
+  - Gwyxan
+  - Zeeple
+  - Pibble
+  - Paige
+  - Luther
+  - Ray
+  - Bartholomew
+  - Dawn
+  - Jack
+  - Wim
+  - Charlotte
+  - Bobby
+  - Kevin
+  - Dan
+  - Tommy
+  - Kian
+  lastNames:
+  - Mann
+  - Anne
+  - Curtis
+  - F. Tucker
+  - van der Klis
+  - Duggan
+  - Dennis
+  - Grant
+  - Brown
+  - Blofield
+  - Sirrell
+  - Beevis
+  - Lasnaim
+  - Hiremeplease
+  - Notanalien
+  - Bleebs
+  - Zorpzorp
+  - Literally An Alien
+  - Rocketman
+  - Anothername
+  - Gunn
+  - Chloroform
+  - Labmade
+  - Spacewalker
+  - Link-Dinne
+  - Lindason
+  - Wells
+  - U. F. Oakley
+  - Handyman
+  - Si Eeyo
+  - Chairman
+  - May
+  - Human-Name
+  - Mungus
+  - Hof
+  - Naaktgeboren
+  - Laser
+  - Money
+  - Neek
+  - Wootton
+  - Smells
+  - Thompson
